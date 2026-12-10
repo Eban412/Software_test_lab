@@ -1,0 +1,18 @@
+CERINTE PENTRU PROIECTAREA SCENARIILOR DE TEST
+R01. Functia publica nivel_10_proces primeste un tablou de intregi si lungimea sa n.
+R02. Pentru n negativ, nivel_10_proces intoarce -1.
+R03. Pentru n egal cu zero, functia externa log este apelata cu argumentul 0.
+R04. Pentru date nul si n pozitiv, nivel_10_proces intoarce -2.
+R05. Pentru n pozitiv, sunt prelucrate in ordine elementele cu indicii 0 pana la n-1.
+R06. Prelucrarea unui element se face prin nivel_10_element, apelata din nivel_10_agregat.
+R07. Pentru valori mai mari decat 80, nivel_10_element limiteaza rezultatul la 80.
+R08. nivel_10_agregat porneste acumularea de la zero.
+R09. nivel_10_agregat avanseaza contorul de parcurgere cu o unitate la fiecare iteratie.
+R10. nivel_10_proces calculeaza un rezultat din valoarea acumulata de nivel_10_agregat.
+R11. Daca rezultatul calculat depaseste 80, rezultatul returnat este limitat la 80.
+R12. Pe traseul final obisnuit, log primeste rezultatul calculat inainte de returnare.
+R13. Cand n este negativ, nu sunt citite elemente din tablou.
+R14. Pentru n pozitiv, elementele negative sunt interpretate consecvent in calculul nivelul.
+R15. Implementarea trebuie sa fie usor de inteles pentru orice utilizator.
+R16. Pentru n egal cu zero, nivel_10_proces intoarce -3 fara calcul aritmetic.
+R17. nivel_10_proces apeleaza log o singura data pentru orice executie cu n negativ.
